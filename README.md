@@ -1,5 +1,9 @@
 # Personal Assistant with Sub-Agents (Supervisor Pattern)
 
+A personal assistant built on the **supervisor pattern**: one supervisor agent routes a plain-language request to a calendar sub-agent, an email sub-agent, or both, then combines their results.
+
+<p align="center"><img src="assets/multi-agent-assistant.svg" alt="Supervisor pattern: request, supervisor, calendar and email sub-agents, combined response" width="100%"></p>
+
 نظام مساعد شخصي يعتمد على **نمط المشرف (Supervisor)**:
 - **طبقة أدوات**: أدوات تقويم وبريد تحتاج مدخلات منظمة (ISO، عناوين بريد).
 - **طبقة وكلاء فرعيين**: وكيل تقويم ووكيل بريد يترجمان الطلبات الطبيعية إلى استدعاءات API.
